@@ -1,3 +1,3 @@
-First Year Computer Engineering | I try to make things that work
+Building for the love of the game
 
-Current Project: exRSS
+Current: exRSS
